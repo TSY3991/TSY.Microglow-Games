@@ -3960,3 +3960,8 @@ body::before {
 
 /* Restrict gesture suppression to the game surface; leave page zoom enabled elsewhere. */
 .orbs-shell #orbsBoard, .orbs-shell .touch-controls button { touch-action: none; }
+
+/* ATK is combat information, so keep it readable with the other mobile HUD text. */
+@media (max-width: 700px) {
+  body .orbs-shell .enemy-stage .enemy-attack { font-size: max(12px, 0.75rem); }
+}

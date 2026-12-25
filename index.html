@@ -2,7 +2,8 @@
 <html lang="zh-Hant">
   <head>
     <meta charset="utf-8">
-    <meta name="theme-color" content="#10232b">
+    <script src="./scripts/theme-mode.js?v=20261112a"></script>
+    <meta name="theme-color" content="#f5f6ed" data-light-theme-color="#f5f6ed" data-dark-theme-color="#0c1a20">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
@@ -34,16 +35,22 @@
     <link rel="manifest" href="./manifest.webmanifest?v=20261013a">
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=20261013a">
     <link rel="stylesheet" href="./shared/lobby-skin.css?v=20261016a">
+    <link rel="stylesheet" href="./theme-mode.css?v=20261112a">
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要內容</a>
     <main class="lobby-shell" id="main-content" tabindex="-1">
       <header class="lobby-hero" aria-labelledby="page-title">
-        <a class="back-link" href="https://tsy3991.github.io/TSY.Microglow-Website/" data-portal-return>回入口網站</a>
-        <a class="account-status-link" href="https://tsy3991.github.io/TSY.Microglow-Website/auth/login.html" data-portal-auth>
-          <span aria-hidden="true">☾</span>
-          <div><small data-portal-auth-meta>微光帳號</small><strong data-portal-auth-label>登入／註冊</strong></div>
-        </a>
+        <div class="lobby-controls" data-theme-controls>
+          <a class="back-link" href="https://tsy3991.github.io/TSY.Microglow-Website/" data-portal-return>回入口網站</a>
+          <div class="lobby-controls-right">
+            <button type="button" class="tsy-theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換深淺色模式">☾ 深色</button>
+            <a class="account-status-link" href="https://tsy3991.github.io/TSY.Microglow-Website/auth/login.html" data-portal-auth>
+              <span aria-hidden="true">☾</span>
+              <div><small data-portal-auth-meta>微光帳號</small><strong data-portal-auth-label>登入／註冊</strong></div>
+            </a>
+          </div>
+        </div>
         <div class="hero-copy">
           <p class="eyebrow">Microglow Mini Games</p>
           <h1 id="page-title">遊戲大廳</h1>
@@ -73,7 +80,7 @@
         <!-- Update data-updated-at whenever a game receives a meaningful public update. -->
         <div class="game-grid" data-sort-by-updated>
           <article class="game-card" data-updated-at="2026-07-06">
-            <img class="game-thumb game-thumb-image" src="./assets/game-previews/tetris-neon-v1.jpg?v=20261012a" alt="" width="640" height="640" loading="lazy" decoding="async">
+            <img class="game-thumb game-thumb-image" src="./assets/game-previews/tetris-neon-v1.jpg?v=20261012a" alt="" width="640" height="640" loading="eager" fetchpriority="high" decoding="async">
             <div class="game-card-copy">
               <p>方塊下落</p>
             <h3>微光俄羅斯方塊</h3>
@@ -83,7 +90,7 @@
           </article>
 
           <article class="game-card" data-updated-at="2026-07-06">
-            <img class="game-thumb game-thumb-image" src="./assets/game-previews/snake-neon-v1.jpg?v=20261012a" alt="" width="640" height="640" loading="lazy" decoding="async">
+            <img class="game-thumb game-thumb-image" src="./assets/game-previews/snake-neon-v1.jpg?v=20261012a" alt="" width="640" height="640" loading="eager" decoding="async">
             <div class="game-card-copy">
               <p>微光蛇行</p>
               <h3>微光貪吃蛇</h3>
@@ -148,12 +155,12 @@
         </div>
       </section>
     </main>
-    <script src="./shared/skip-link.js?v=20261013a"></script>
-    <script src="./shared/sort-by-updated.js?v=20261031a"></script>
-    <script src="./shared/portal-return.js?v=20260704c"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-    <script src="./shared/microglow-auth.js?v=20260728b"></script>
-    <script src="./shared/microglow-auth-status.js?v=20260727a"></script>
+    <script src="./shared/skip-link.js?v=20261013a" defer></script>
+    <script src="./shared/sort-by-updated.js?v=20261031a" defer></script>
+    <script src="./shared/portal-return.js?v=20260704c" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" defer></script>
+    <script src="./shared/microglow-auth.js?v=20260728b" defer></script>
+    <script src="./shared/microglow-auth-status.js?v=20260727a" defer></script>
   <script src="scripts/portal-visit-beacon.js?v=20261102a" defer></script>
 </body>
 </html>

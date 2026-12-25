@@ -1127,3 +1127,11 @@ body::before { background: linear-gradient(180deg, #edf9f5, transparent 260px); 
   .game-overlay strong { font-size: 1.3rem; }
   .game-overlay span { font-size: 0.82rem; }
 }
+
+/* Keep stage copy and compact navigation/control labels legible on phones. */
+@media (max-width: 700px) {
+  .gem-shell .challenge-heading > span,
+  .gem-shell .challenge-card > p,
+  body .gem-shell .return-nav a,
+  body .gem-shell .top-actions button { font-size: max(12px, 0.75rem); }
+}

@@ -1,0 +1,212 @@
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* 2026 Modern Capsule Toggle */
+.tsy-theme-toggle {
+  position: static;
+  z-index: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  flex: 0 0 auto;
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid var(--line, #c5d9cb);
+  border-radius: 999px;
+  color: var(--ink, #173e37);
+  background: var(--panel, #fffdf5);
+  box-shadow: 0 2px 4px rgba(23, 62, 55, 0.08);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+.tsy-theme-toggle:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(23, 62, 55, 0.12);
+  filter: brightness(0.98);
+}
+
+.tsy-theme-toggle:active {
+  transform: translateY(1px);
+}
+
+.tsy-theme-toggle:focus-visible {
+  outline: 3px solid #0a887e;
+  outline-offset: 3px;
+}
+
+:root[data-theme="dark"] .tsy-theme-toggle {
+  color: #f6f3e9;
+  background: #162f38;
+  border-color: rgba(142, 224, 207, 0.28);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="dark"] .tsy-theme-toggle:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  border-color: rgba(142, 224, 207, 0.45);
+}
+
+:root[data-theme="dark"] .tsy-theme-toggle:focus-visible {
+  outline-color: #8ee0cf;
+}
+
+/* Lobby Header Top Controls Bar */
+.lobby-controls {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  margin-bottom: 12px;
+}
+
+.lobby-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lobby-controls .back-link,
+.lobby-controls .account-status-link {
+  position: static !important;
+}
+
+@media (max-width: 540px) {
+  .lobby-controls {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .lobby-controls-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .hero-copy {
+    padding-top: 4px !important;
+  }
+}
+
+/* Modern Typography and Breathing Room */
+.game-card-copy span {
+  line-height: 1.7;
+  font-size: 0.92rem;
+  font-weight: 450;
+}
+
+.hero-copy > p:not(.eyebrow) {
+  line-height: 1.75;
+}
+
+/* 2026 Dark Mode Palette for Microglow Games Lobby */
+:root[data-theme="dark"] {
+  --page: #0c1a20;
+  --ink: #f6f3e9;
+  --ink-soft: #cce3dd;
+  --muted: #8fa7a0;
+  --panel: rgba(22, 47, 56, 0.92);
+  --line: rgba(142, 224, 207, 0.18);
+  --shadow: 0 14px 32px rgba(0, 0, 0, 0.36);
+}
+
+:root[data-theme="dark"] body {
+  background:
+    radial-gradient(ellipse at 12% 5%, rgba(47, 215, 255, 0.08), transparent 45%),
+    radial-gradient(ellipse at 90% 20%, rgba(142, 224, 207, 0.06), transparent 50%),
+    linear-gradient(#0b191e, #10232b) !important;
+  color: #f6f3e9;
+}
+
+:root[data-theme="dark"] .lobby-hero {
+  border-color: rgba(142, 224, 207, 0.22);
+  background: linear-gradient(135deg, #162f38, #10232b) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+:root[data-theme="dark"] .hero-copy {
+  color: #f6f3e9;
+}
+
+:root[data-theme="dark"] .hero-copy > p:not(.eyebrow) {
+  color: #cce3dd;
+}
+
+:root[data-theme="dark"] .eyebrow {
+  color: #8ee0cf;
+  background: #1e3e4a;
+}
+
+:root[data-theme="dark"] .back-link,
+:root[data-theme="dark"] .account-status-link {
+  border-color: rgba(142, 224, 207, 0.22);
+  color: #8ee0cf;
+  background: #162f38;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24);
+}
+
+:root[data-theme="dark"] .account-status-link small {
+  color: #8fa7a0;
+}
+
+:root[data-theme="dark"] .account-status-link.is-guest {
+  border-color: #735d2d;
+  background: #2b2210;
+}
+
+:root[data-theme="dark"] .account-status-link.is-signed-in {
+  border-color: #2e6659;
+  background: #14362e;
+}
+
+:root[data-theme="dark"] .section-heading h2 {
+  color: #f6f3e9;
+}
+
+:root[data-theme="dark"] .section-heading span {
+  color: #8fa7a0;
+}
+
+:root[data-theme="dark"] .game-card {
+  border-color: rgba(142, 224, 207, 0.18);
+  background: #162f38;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="dark"] .game-card-copy p {
+  color: #8ee0cf;
+}
+
+:root[data-theme="dark"] .game-card-copy h3 {
+  color: #f6f3e9;
+}
+
+:root[data-theme="dark"] .game-card-copy span {
+  color: #cce3dd;
+}
+
+:root[data-theme="dark"] .primary-link {
+  background: linear-gradient(135deg, #0d9488, #075e59);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="dark"] .game-card.is-coming {
+  background: rgba(22, 47, 56, 0.55);
+  border-color: rgba(142, 224, 207, 0.1);
+}
+
+:root[data-theme="dark"] .disabled-link {
+  background: #1b3842;
+  color: #8fa7a0;
+  border-color: #284c59;
+}
